@@ -73,6 +73,12 @@ a{color:var(--rot)}
 .produkt .btn small{font-weight:500;opacity:.9}
 .transparenz{font-size:13.5px;color:var(--grau);background:var(--weiss);border-left:4px solid var(--rot);border-radius:8px;padding:12px 16px;margin:22px 0 0;max-width:760px}
 
+/* Neue Listen: volles Crest im Seitenkopf */
+.seitenkopf.mit-crest .wrap{position:relative;min-height:290px;padding-right:330px}
+.seitenkopf.mit-crest .crest{position:absolute;right:22px;top:0;width:270px;filter:drop-shadow(0 14px 30px rgba(60,40,10,.18));transform:rotate(-4deg)}
+.seitenkopf.mit-crest h1{line-height:1.1;text-wrap:balance}
+#listen{scroll-margin-top:60px}
+
 /* Fuss */
 .fuss{background:var(--schwarz);color:#d9d2c6;padding:44px 0 34px;font-size:15px}
 .fuss .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
@@ -96,4 +102,7 @@ a{color:var(--rot)}
   .kopf nav a.pin{margin-left:0;padding:8px 12px;font-size:14px}
   .hero h1{font-size:46px}
   .marke span{font-size:22px}
+  .seitenkopf.mit-crest .wrap{padding-right:22px;min-height:0}
+  .seitenkopf.mit-crest .crest{position:static;width:150px;margin:0 0 18px}
+  .seitenkopf.mit-crest h1{font-size:clamp(34px,11vw,46px)}
 }
