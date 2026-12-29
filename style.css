@@ -1,4 +1,4 @@
-@font-face{font-family:"Anton";src:url("/fonts/Anton-Regular.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Anton";src:url("fonts/Anton-Regular.ttf") format("truetype");font-display:swap}
 :root{--schwarz:#141414;--rot:#D32027;--rot-dunkel:#a8161c;--creme:#f6f0e6;--creme2:#efe6d6;--grau:#5f5a52;--rand:#e4d9c6;--weiss:#fffdf9}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
